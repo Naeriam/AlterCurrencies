@@ -1,3 +1,3 @@
-# WoW Patch 12.1.5
+# WoW Patch 12.1.7
 
 - Interface number updated
